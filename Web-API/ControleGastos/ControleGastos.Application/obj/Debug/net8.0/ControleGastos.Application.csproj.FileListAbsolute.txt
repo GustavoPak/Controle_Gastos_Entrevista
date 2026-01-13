@@ -1,0 +1,15 @@
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\bin\Debug\net8.0\ControleGastos.Application.deps.json
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\bin\Debug\net8.0\ControleGastos.Application.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\bin\Debug\net8.0\ControleGastos.Application.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.AssemblyInfoInputs.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.AssemblyInfo.cs
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.csproj.CoreCompileInputs.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\refint\ControleGastos.Application.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ref\ControleGastos.Application.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\bin\Debug\net8.0\ControleGastos.Model.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\bin\Debug\net8.0\ControleGastos.Model.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\ControleGastos.Application.csproj.AssemblyReference.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Application\obj\Debug\net8.0\Controle.36F2AAE6.Up2Date

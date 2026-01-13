@@ -1,0 +1,11 @@
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\bin\Debug\net8.0\ControleGastos.Model.deps.json
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\bin\Debug\net8.0\ControleGastos.Model.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\bin\Debug\net8.0\ControleGastos.Model.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ControleGastos.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ControleGastos.Model.AssemblyInfoInputs.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ControleGastos.Model.AssemblyInfo.cs
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ControleGastos.Model.csproj.CoreCompileInputs.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ControleGastos.Model.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\refint\ControleGastos.Model.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ControleGastos.Model.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Model\obj\Debug\net8.0\ref\ControleGastos.Model.dll

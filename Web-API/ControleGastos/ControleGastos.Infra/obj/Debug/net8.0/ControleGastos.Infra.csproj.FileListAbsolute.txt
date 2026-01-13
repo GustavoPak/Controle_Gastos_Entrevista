@@ -1,0 +1,17 @@
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\bin\Debug\net8.0\ControleGastos.Infra.deps.json
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\bin\Debug\net8.0\ControleGastos.Infra.runtimeconfig.json
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\bin\Debug\net8.0\ControleGastos.Infra.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\bin\Debug\net8.0\ControleGastos.Infra.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\bin\Debug\net8.0\ControleGastos.Model.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\bin\Debug\net8.0\ControleGastos.Model.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.csproj.AssemblyReference.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.AssemblyInfoInputs.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.AssemblyInfo.cs
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.csproj.CoreCompileInputs.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\Controle.326F3DC4.Up2Date
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\refint\ControleGastos.Infra.dll
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.pdb
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ControleGastos.Infra.genruntimeconfig.cache
+C:\Users\gutsk\Documents\Projeto-Entrevista\Web-API\ControleGastos\ControleGastos.Infra\obj\Debug\net8.0\ref\ControleGastos.Infra.dll

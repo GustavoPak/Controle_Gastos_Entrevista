@@ -1,0 +1,438 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.API\\ControleGastos.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.API\\ControleGastos.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.API\\ControleGastos.API.csproj",
+        "projectName": "ControleGastos.API",
+        "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.API\\ControleGastos.API.csproj",
+        "packagesPath": "C:\\Users\\gutsk\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\gutsk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj"
+              },
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra.IOC\\ControleGastos.Infra.IOC.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra.IOC\\ControleGastos.Infra.IOC.csproj"
+              },
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj",
+        "projectName": "ControleGastos.Application",
+        "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj",
+        "packagesPath": "C:\\Users\\gutsk\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\gutsk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra.IOC\\ControleGastos.Infra.IOC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra.IOC\\ControleGastos.Infra.IOC.csproj",
+        "projectName": "ControleGastos.Infra.IOC",
+        "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra.IOC\\ControleGastos.Infra.IOC.csproj",
+        "packagesPath": "C:\\Users\\gutsk\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra.IOC\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\gutsk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj"
+              },
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj"
+              },
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj",
+        "projectName": "ControleGastos.Infra",
+        "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\ControleGastos.Infra.csproj",
+        "packagesPath": "C:\\Users\\gutsk\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Infra\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\gutsk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj": {
+                "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.Relational": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "None",
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.Extensions.Configuration.FileExtensions": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj",
+        "projectName": "ControleGastos.Model",
+        "projectPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\ControleGastos.Model.csproj",
+        "packagesPath": "C:\\Users\\gutsk\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Model\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\gutsk\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

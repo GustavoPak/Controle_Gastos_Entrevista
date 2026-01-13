@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ControleGastos.API/ControleGastos.API.csproj" Id="b3f7dce9-a8f7-43b5-9a6e-cbde795f545d" />
+  <Project Path="ControleGastos.Application/ControleGastos.Application.csproj" />
+  <Project Path="ControleGastos.Infra.IOC/ControleGastos.Infra.IOC.csproj" Id="388d9887-61f0-4749-b8a5-b97f2dc05017" />
+  <Project Path="ControleGastos.Infra/ControleGastos.Infra.csproj" />
+  <Project Path="ControleGastos.Model.Tests/ControleGastos.Model.Tests.csproj" Id="a62cb5a3-d49c-42fe-9226-c6eacf0bdc01" />
+  <Project Path="ControleGastos.Model/ControleGastos.Model.csproj" />
+</Solution>

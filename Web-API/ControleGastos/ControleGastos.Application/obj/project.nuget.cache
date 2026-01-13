@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "V57smkbByeA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gutsk\\Documents\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos.Application\\ControleGastos.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gutsk\\.nuget\\packages\\automapper\\12.0.0\\automapper.12.0.0.nupkg.sha512",
+    "C:\\Users\\gutsk\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}

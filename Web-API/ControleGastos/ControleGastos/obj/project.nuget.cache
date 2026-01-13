@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "iAxJ6fM7yZQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gutsk\\OneDrive\\Documentos\\Projeto-Entrevista\\Web-API\\ControleGastos\\ControleGastos\\ControleGastos.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gutsk\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\gutsk\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
